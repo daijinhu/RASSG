@@ -1,0 +1,6 @@
+{
+  "train": 320,
+  "selection": 64,
+  "calibration": 64,
+  "test": 2400
+}

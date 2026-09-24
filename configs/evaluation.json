@@ -1,0 +1,92 @@
+{
+  "clock": {
+    "control_interval_s": 0.32,
+    "processing_latency_s": 0.01,
+    "cancel_latency_s": 0.02,
+    "dispatch_latency_s": 0.0
+  },
+  "actions": [
+    {
+      "name": "w3.3_r0.0375",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.3,
+      "c_cancel": 0.075,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.3_r0.075",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.3,
+      "c_cancel": 0.15,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.3_r0.125",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.3,
+      "c_cancel": 0.25,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.3_r0.175",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.3,
+      "c_cancel": 0.35,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.65_r0.0375",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.65,
+      "c_cancel": 0.075,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.65_r0.075",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.65,
+      "c_cancel": 0.15,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.65_r0.125",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.65,
+      "c_cancel": 0.25,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    },
+    {
+      "name": "w3.65_r0.175",
+      "tool_latency_s": 4.0,
+      "cancel_window_s": 3.65,
+      "c_cancel": 0.35,
+      "c_stale": 2.0,
+      "beta_delay": 1.0,
+      "risk_class": "medium"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "settings": {
+    "n": 3,
+    "margin": 0.0,
+    "fresh_restart": false
+  }
+}

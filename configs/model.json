@@ -1,0 +1,25 @@
+{
+  "variant": "multi",
+  "seed": 0,
+  "hidden_dim": 64,
+  "epochs": 120,
+  "patience": 6,
+  "lr": 0.001,
+  "batch_size": 32,
+  "version_balance": true,
+  "boundary_weight": 1.0,
+  "horizons": [
+    0.16,
+    0.32,
+    0.64,
+    0.96,
+    1.28,
+    1.92,
+    2.88,
+    4.0
+  ],
+  "text_features": true,
+  "threads": 2,
+  "conditional_time_weight": 0.0,
+  "semantic_features": true
+}

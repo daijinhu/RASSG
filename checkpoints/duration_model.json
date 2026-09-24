@@ -1,0 +1,68 @@
+{
+  "version": "source_gaussian_version_duration_v1",
+  "feature_indices": [
+    63,
+    64,
+    65,
+    66,
+    59,
+    60,
+    61,
+    70
+  ],
+  "feature_names": [
+    "short_time_cue_count_over_4",
+    "deliberation_cue_count_over_4",
+    "checking_cue_count_over_4",
+    "affirmation_cue_count_over_4",
+    "repair_marker_count_over_4",
+    "hesitation_count_over_4",
+    "prefix_token_count_over_100",
+    "timing_cue_ever_seen"
+  ],
+  "feature_mean": [
+    0.09169460075809446,
+    0.15390530400607447,
+    0.09169460075809446,
+    0.0,
+    0.0,
+    0.049368039641993496,
+    0.10314463449672472,
+    0.9823996190566749
+  ],
+  "feature_std": [
+    0.12048132793647844,
+    0.1216120199664342,
+    0.12048132793647844,
+    1.0,
+    1.0,
+    0.09952289471475857,
+    0.017408191538468582,
+    0.13149375473372432
+  ],
+  "coefficients": [
+    -0.1528465254102307,
+    0.19613794049810565,
+    -0.15284652541022828,
+    0.0,
+    0.0,
+    0.02502351095799772,
+    0.062350944235915695,
+    0.16540949173798009
+  ],
+  "intercept": 1.5278010560340372,
+  "sigma_s": 0.29238280702235414,
+  "alpha": 0.001,
+  "scale_multiplier": 1.0,
+  "horizons": [
+    0.16,
+    0.32,
+    0.64,
+    0.96,
+    1.28,
+    1.92,
+    2.88,
+    4.0
+  ],
+  "fit_report": {}
+}
